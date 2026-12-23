@@ -1,0 +1,5 @@
+Data Analyst Roadmap:
+Essential skills include SQL, Python (Pandas, NumPy), Microsoft Excel (Pivot Tables, DAX), Statistics, and Power BI or Tableau.
+
+Typical Tasks:
+Cleaning messy datasets, writing analytical SQL queries, building KPI dashboards, and presenting actionable business recommendations.

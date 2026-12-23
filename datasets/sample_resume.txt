@@ -1,0 +1,16 @@
+Mithila Mostofa
+Email: mithila@example.com
+Phone: +880 1700-000000
+
+Summary
+Computer Science graduate skilled in data analysis, full-stack web development, and AI/ML.
+
+Education
+B.Sc. in Computer Science and Engineering
+
+Skills
+Python, SQL, Excel, Power BI, React, TypeScript, FastAPI, PostgreSQL
+
+Projects
+- Sales Analytics Dashboard using Excel Power Query, Pivot Tables, and Power BI.
+- TechWise AI RAG recommendation prototype using Python and vector search.

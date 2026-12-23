@@ -1,0 +1,3 @@
+Full-Stack Developer Roadmap:
+Frontend requires HTML, CSS, JavaScript, TypeScript, React, and Tailwind CSS.
+Backend requires Node.js/Express or Python/FastAPI, REST APIs, JWT authentication, and PostgreSQL.

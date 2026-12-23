@@ -1,0 +1,8 @@
+AI Engineer Roadmap:
+Core skills include Python, Machine Learning, Deep Learning, NLP, RAG, LLM APIs (Gemini/Claude), and FastAPI.
+
+RAG Architecture:
+Retrieval-Augmented Generation splits documents into chunks, embeds them into vectors, stores them in ChromaDB/FAISS/Milvus, retrieves the most relevant chunks, and feeds them to an LLM for grounded answers.
+
+Portfolio Ideas:
+Build a Resume Analyzer with hybrid skill matching, a source-cited RAG Career Assistant, and an AI Mock Interview Evaluator.
